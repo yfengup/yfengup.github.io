@@ -51,7 +51,10 @@
         <ul class="jump-links">
           <li><a href="#robotac-skin">RoboTac Skin</a></li>
           <li><a href="#ml-skin">ML-skin</a></li>
+          <li><a href="#lumitac">LumiTac</a></li>
           <li><a href="#mc-tac">MC-Tac</a></li>
+          <li><a href="#magcilia">MagCilia</a></li>
+          <li><a href="#magpillar">MagPillar</a></li>
           <li><a href="#electronic-slime">Electronic Slime</a></li>
         </ul>
       </nav>
@@ -105,6 +108,30 @@
       </div>
     </section>
 
+    <section class="project" id="lumitac" aria-labelledby="lumitac-topic">
+      <p class="topic">Optical Tactile Sensing</p>
+      <h2 id="lumitac-topic">Six-Axis Optical Tactile Sensor (LumiTac)</h2>
+      <div class="project-body" id="lumitac-details">
+        <div class="project-copy">
+          <p>Six-axis tactile feedback on a gripper or robotic hand calls for a sensor that is small, accurate, and fast enough for online control.</p>
+          <p>LumiTac is a camera-free optical sensor 12 mm in diameter and 4.75 mm thick. Five light emitters and five RGBW photoreceivers face each other through translucent silicone. Compression, shear, bending, and torsion shift the internal light field, and a compact neural network recovers three forces and three moments at about 300 Hz. The video shows load tracking, small-force and tapping tests, tactile-guided manipulation, and physical human–robot interaction.</p>
+          <ul class="resource-links" aria-label="LumiTac preprint">
+            <li><a href="https://arxiv.org/abs/2611.05936">Preprint on arXiv</a></li>
+          </ul>
+          <details class="disclosure">
+            <summary>Full citation</summary>
+            <p class="full-citation">Hao Wu†, Haotian Guo†, Yu Feng†, Yutong Wang, and Jianshu Zhou. “LumiTac: Compact, High-Rate Six-Axis Optical Tactile Sensing for Human-Robot Interaction.” <cite>arXiv preprint</cite> arXiv:2611.05936 (2026). † Equal contribution.</p>
+          </details>
+        </div>
+        <figure id="lumitac-demo">
+          <video class="project-media" controls muted playsinline preload="none" poster="../assets/images/lumitac.jpg" aria-label="LumiTac demonstration">
+            <source src="../assets/video/lumitac.mp4" type="video/mp4">
+          </video>
+          <figcaption>Six-axis sensing and robotic demonstrations <a href="../assets/video/lumitac.mp4">MP4</a></figcaption>
+        </figure>
+      </div>
+    </section>
+
     <section class="project" id="mc-tac" aria-labelledby="mc-tac-topic">
       <p class="topic">Magnetic Tactile Sensing</p>
       <h2 id="mc-tac-topic">Magnetociliary Tactile Sensor (MC-Tac)</h2>
@@ -125,6 +152,54 @@
             <source src="../assets/video/mc-tac.mp4" type="video/mp4">
           </video>
           <figcaption>Robotic ring placement <a href="../assets/video/mc-tac.mp4">MP4</a> <a href="https://www.youtube.com/watch?v=YdQMEiwvFP8">YouTube</a></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="project" id="magcilia" aria-labelledby="magcilia-topic">
+      <p class="topic">Magnetic Tactile Sensing</p>
+      <h2 id="magcilia-topic">Compact 3D Force Sensing with Magnetic Cilia (MagCilia)</h2>
+      <div class="project-body" id="magcilia-details">
+        <div class="project-copy">
+          <p>Grasping and surface exploration depend on both normal and tangential forces, yet a fingertip leaves little room for a multi-axis sensor.</p>
+          <p>MagCilia pairs a flexible magnetic-cilia structure with a single Hall sensor. A regression model that combines the present magnetic field with its recent changes reconstructs three-axis force. The video shows tangential-force-guided gripper adjustment, load monitoring under external perturbations, and online recognition of six surfaces.</p>
+          <ul class="resource-links" aria-label="MagCilia preprint">
+            <li><a href="https://arxiv.org/abs/2610.09536">Preprint on arXiv</a></li>
+          </ul>
+          <details class="disclosure">
+            <summary>Full citation</summary>
+            <p class="full-citation">Yu Feng†, Hao Wu†, Haotian Guo†, Haoming Liu, William Su, Jingxiang Guo, Jiankun Li, Masayoshi Tomizuka, Wen Jung Li, and Jianshu Zhou. “MagCilia: A Compact Magnetociliary Tactile Sensor with 3D Force Sensing for Robotic Contact Perception and Grasping Feedback.” <cite>arXiv preprint</cite> arXiv:2610.09536 (2026). † Equal contribution.</p>
+          </details>
+        </div>
+        <figure id="magcilia-demo">
+          <video class="project-media" controls muted playsinline preload="none" poster="../assets/images/magcilia.jpg" aria-label="MagCilia demonstration">
+            <source src="../assets/video/magcilia.mp4" type="video/mp4">
+          </video>
+          <figcaption>3D force sensing and grasping feedback <a href="../assets/video/magcilia.mp4">MP4</a></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="project" id="magpillar" aria-labelledby="magpillar-topic">
+      <p class="topic">Magnetic Tactile Sensing</p>
+      <h2 id="magpillar-topic">Magnetopillar Array for Surface Perception (MagPillar)</h2>
+      <div class="project-body" id="magpillar-details">
+        <div class="project-copy">
+          <p>Spider tactile hairs bend on contact and convey surface texture. MagPillar adapts this idea with a soft array of magnetic pillars above a three-axis Hall sensor, so textures and geometric features produce distinct patterns in the combined magnetic field.</p>
+          <p>During robotic scans, spectral features of the signal separate six material surfaces, and scans over periodic protrusions follow changes in surface profile. The video shows the sensor structure, its sensing principle, and robotic surface scans.</p>
+          <ul class="resource-links" aria-label="MagPillar preprint">
+            <li><a href="https://arxiv.org/abs/2611.01609">Preprint on arXiv</a></li>
+          </ul>
+          <details class="disclosure">
+            <summary>Full citation</summary>
+            <p class="full-citation">Haotian Guo†, Yu Feng†, Hao Wu†, Jiazhi Tang, Ningbin Zhang, and Jianshu Zhou. “MagPillar: A Soft Magnetopillar Array Tactile Sensor for Robotic Surface Perception.” <cite>arXiv preprint</cite> arXiv:2611.01609 (2026). † Equal contribution.</p>
+          </details>
+        </div>
+        <figure id="magpillar-demo">
+          <video class="project-media" controls muted playsinline preload="none" poster="../assets/images/magpillar.jpg" aria-label="MagPillar demonstration">
+            <source src="../assets/video/magpillar.mp4" type="video/mp4">
+          </video>
+          <figcaption>Robotic surface scans <a href="../assets/video/magpillar.mp4">MP4</a></figcaption>
         </figure>
       </div>
     </section>
