@@ -152,8 +152,8 @@ p:not([class]) { text-align: justify; hyphens: auto; -webkit-hyphens: auto; text
 }
 .selected-grid {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: clamp(1.25rem, 2.8vw, 2rem);
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: clamp(1.1rem, 2.2vw, 1.5rem);
 }
 .selected-project { display: flex; flex-direction: column; }
 .project-preview {
@@ -345,7 +345,7 @@ p:not([class]) { text-align: justify; hyphens: auto; -webkit-hyphens: auto; text
 .service-block p { margin-bottom: 0.6rem; }
 
 @media (max-width: 960px) {
-  .selected-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .selected-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
 
 @media (max-width: 730px) {
