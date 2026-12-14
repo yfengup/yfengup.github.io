@@ -175,7 +175,7 @@ p:not([class]) { text-align: justify; hyphens: auto; -webkit-hyphens: auto; text
 .project-preview:hover { border-color: var(--accent); }
 .selected-project h3 a { color: var(--ink); text-decoration: none; }
 .selected-project h3 a:hover { color: var(--accent); text-decoration: underline; }
-.selected-project p { margin: 0.5rem 0 0.65rem; font-size: 0.93rem; }
+.selected-project p { margin: 0.5rem 0 0.65rem; font-size: 0.93rem; text-align: left; }
 .selected-project .venue {
   margin: 0.24rem 0 0;
   color: var(--muted);
